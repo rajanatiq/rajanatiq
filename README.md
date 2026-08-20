@@ -1,7 +1,7 @@
 # Muhammad Natiq Zaheer
 **Full-Stack Developer** — Flutter · React · FastAPI
 
-Rawalpindi, Pakistan | [Email](mailto:mq2027474@gmail.com) · [LinkedIn](https://linkedin.com/in/rajanatiq) · [GitHub](https://github.com/rajanatiq) · [WhatsApp](https://wa.me/923105008325)
+Rawalpindi, Pakistan | [Email](mailto:mq2027474@gmail.com) · [LinkedIn](https://linkedin.com/in/rajanatiq) · [GitHub]([https://github.com/rajanatiq](https://www.linkedin.com/in/muhammad-natiq-zaheer-8a72ab362/)) · [WhatsApp](https://wa.me/923105008325)
 
 ---
 
