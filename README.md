@@ -16,14 +16,16 @@ Full-stack developer with hands-on experience building cross-platform mobile app
 **Backend:** FastAPI, Python, SQLite
 **Tools:** Git, GitHub, Postman
 
-## Featured Project
+## Featured Projects
 
-**Health — Online Medical Store & Rx Screening** *(Final Year Project)*
-Cross-platform pharmacy/medicine delivery platform with real-time inventory management and prescription verification.
-- Mobile app: Flutter + Dart
-- Web dashboard: React
-- Backend: FastAPI (Python)
-- [Repo →](https://github.com/rajanatiq/medical-store-app)
+**Medical Diagnosis Assistant** *(Final Year Project)*
+AI-based system that checks patient symptoms and predicts likely disease.
+- Backend (Python): [medical-diagnosis-assistant-backend](https://github.com/rajanatiq/medical-diagnosis-assistant-backend)
+- Frontend (JavaScript): [medical-diagnosis-assistant-frontend](https://github.com/rajanatiq/medical-diagnosis-assistant-frontend)
+
+**Online Medical Store & Rx Screening**
+Helps patients locate the nearest pharmacy that has their doctor-prescribed medicine in stock, based on their location.
+- [online_medical_store_-_rx_screening](https://github.com/rajanatiq/online_medical_store_-_rx_screening)
 
 ## GitHub Stats
 
